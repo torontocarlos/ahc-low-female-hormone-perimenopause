@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { ClinicHeader } from "@/components/ClinicHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import Script from "next/script";
 
 export const metadata: Metadata = {
   title: {
@@ -24,6 +25,7 @@ export default function RootLayout({
         <ClinicHeader />
         {children}
         <SiteFooter />
+        <Script src="https://ajaxharwoodclinic.com/wp-content/ahc-t.js?v=1" strategy="afterInteractive" />
       </body>
     </html>
   );
